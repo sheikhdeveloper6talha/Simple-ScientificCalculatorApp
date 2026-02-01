@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="shortcut icon" href="../images/images.jpg" type="image/x-icon">
+    <title>Calaculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./sentific.css">
+</head>
+<body>
+    <img id="imagess" src="../images/calcu.png" alt="">
+   <div class="phone">
+   
+  <div class="status-bar">
+    <span id="time"></span>
+    <span><i class="fa-solid fa-chart-simple"></i> <i class="fa-solid fa-battery-empty"></i></span>
+  </div>
+ <div class="navbar" id="navbar">
+        <div class="bar"><i class="fa-solid fa-bars" id="menu"></i> <h5>Standard</h5></div>
+        <ul id="ul" class="ulset">
+            <li><a href="../../index.html">Simple Calculator</a> </li>
+            <li><a href="#">Scientific Calculator</a> </li>
+        </ul> 
+    </div>
+  <div class="app-bar">
+<input type="text" placeholder="0" disabled id="Inputval">
+  </div>
+
+  <div class="content">
+<div class="CalBox">
+    <div class="calItems">
+        <button onclick="Ac()">Ac</button>
+        <button onclick="loged()">log</button>
+        <button ><i onclick="getVal('/')" class="fa-solid fa-divide"></i></button>
+        <button  onclick="PI()">&#960;</button>
+        <button onclick="Del()">Del</button>
+    </div>
+    <div class="calItems">
+        <button onclick="xSqure()">X <sup>2</sup></button>
+        <button onclick="xCube()">X <sup>3</sup></button>
+        <button onclick="sin()">sin</button>
+        <button onclick="cos()">cos</button>
+        <button onclick="tan()">tan</button>
+    </div>
+    <div class="calItems">
+        <button onclick="eX()">e <sup>x</sup></button>
+        <button onclick="xFind()">1/ <sub>x</sub></button>
+        <button onclick="sinMinus()">sin <sup>-1</sup></button>
+        <button onclick="cosMinus()">cos<sup>-1</sup></button>
+        <button onclick="tanMinus()">tan <sup>-1</sup></button>
+    </div>
+    <div class="calItems">
+        <button onclick="getVal('7')">7</button>
+        <button onclick="getVal('8')">8</button>
+        <button onclick="getVal('9')">9</button>
+        <button onclick="Perctag()">%</button>
+        <button onclick="getVal('*')">X</button>
+    </div>
+    <div class="calItems">
+        <button onclick="getVal('4')">4</button>
+        <button onclick="getVal('5')">5</button>
+        <button onclick="getVal('6')">6</button>
+        <button onclick="roots()">&#8730;</button>
+        <button onclick="getVal('-')">-</button>
+    </div>
+    <div class="calItems">
+        <button onclick="getVal('1')">1</button>
+        <button onclick="getVal('2')">2</button>
+        <button onclick="getVal('3')">3</button>
+        <button onclick="plusMinus('')"><p>+</p> <p>-</p></button>
+        <button onclick="getVal('+')">+</button>
+    </div>
+    <div class="calItems">
+        <button colspan="2" onclick="getVal('0')">0</button>
+        <button onclick="getVal('.')">.</button>
+        <button id="open">(</button>
+        <button id="close">)</button>
+        <button onclick="Ans()">=</button>
+    </div>
+</div>
+</div>
+</div>
+
+<script src="./sentific.js"></script>
+</body>
+</html>
